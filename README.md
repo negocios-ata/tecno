@@ -1,0 +1,2 @@
+# tecno
+Venta de TIC
