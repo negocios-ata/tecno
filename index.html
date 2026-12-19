@@ -7,8 +7,7 @@
 <meta name="description" content="Tecnología en Jovellanos: PC, discos SSD, monitores, accesorios y servicios de programación (Node.js, Python, PHP y APK). Entrega en Jovellanos. WhatsApp 52164763 / 55857689.">
 <link rel="canonical" href="https://negocios-ata.github.io/tecno/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1c1f'/%3E%3Ctext x='32' y='45' font-family='Helvetica,Arial,sans-serif' font-size='38' font-weight='bold' fill='%233cc4b3' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
-<meta name="theme-color" content="#faf5ed" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#17110e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#faf5ed">
 
 <!-- Vista previa al compartir el enlace (Open Graph / WhatsApp / Facebook) -->
 <meta property="og:type" content="website">
@@ -30,7 +29,6 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600;700&display=swap">
 <style>
 :root{--bg:#faf5ed;--surf:#fffdf9;--ink:#1c1512;--mute:#6b5c53;--line:#e8dccd;--acc:#e8491d;--acc2:#0e6b62;--accT:#fff;--tag:#ffd43b;--tagT:#1c1512;--shadow:0 3px 14px rgba(60,30,10,.08);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17110e;--surf:#231a16;--ink:#f8f1e9;--mute:#b8a89d;--line:#3b2d25;--acc:#ff7a3d;--acc2:#3cc4b3;--accT:#1e1108;--shadow:0 3px 14px rgba(0,0,0,.4);color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#17110e;--surf:#231a16;--ink:#f8f1e9;--mute:#b8a89d;--line:#3b2d25;--acc:#ff7a3d;--acc2:#3cc4b3;--accT:#1e1108;--shadow:0 3px 14px rgba(0,0,0,.4);color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-padding-top:88px;scroll-behavior:smooth}
@@ -369,8 +367,7 @@ document.addEventListener("keydown",function(e){
   var guardado=null; try{guardado=localStorage.getItem("tecno-tema")}catch(e){}
   if(guardado) root.setAttribute("data-theme",guardado);
   btn.addEventListener("click",function(){
-    var oscuro=root.getAttribute("data-theme")==="dark" ||
-      (!root.getAttribute("data-theme") && window.matchMedia && window.matchMedia("(prefers-color-scheme:dark)").matches);
+    var oscuro=root.getAttribute("data-theme")==="dark";
     var nuevo=oscuro?"light":"dark";
     root.setAttribute("data-theme",nuevo);
     try{localStorage.setItem("tecno-tema",nuevo)}catch(e){}
